@@ -1,0 +1,10 @@
+.pokedex {
+  display: flex;
+  flex-direction: column;
+  
+  
+}
+#poke {
+ margin: 0 auto;
+ letter-spacing: 5px;
+}
